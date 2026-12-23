@@ -1,6 +1,6 @@
 # ActiveDC Engineer — Web Console for AD Administrators
 
-A web-based operations console for Active Directory administrators and Domain Controller engineers. It consolidates day-to-day DC health checks, replication monitoring, and directory maintenance into a single browser UI.
+A web-based operations console for Active Directory administrators and Domain Controller engineers. It consolidates day-to-day DC health checks, replication monitoring, and directory maintenance into a single browser GUI.
 
 ## Who This Is For
 
